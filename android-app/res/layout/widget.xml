@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/root"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="12dp" android:gravity="center_vertical"
+    android:background="@drawable/wbg" android:layoutDirection="rtl">
+  <TextView android:id="@+id/w_h" android:layout_width="match_parent" android:layout_height="wrap_content"
+      android:text="ماتشاتي ⚽" android:textColor="#4ade80" android:textSize="12sp" android:textStyle="bold"/>
+  <TextView android:id="@+id/w_m" android:layout_width="match_parent" android:layout_height="wrap_content"
+      android:textColor="#ffffff" android:textSize="15sp" android:textStyle="bold" android:maxLines="2" android:paddingTop="2dp"/>
+  <TextView android:id="@+id/w_t" android:layout_width="match_parent" android:layout_height="wrap_content"
+      android:textColor="#d1fae5" android:textSize="12sp" android:paddingTop="2dp"/>
+</LinearLayout>
