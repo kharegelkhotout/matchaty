@@ -1,0 +1,165 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Matchaty//Team calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مباريات إنبي - ماتشاتي
+X-WR-TIMEZONE:Africa/Cairo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:tsdb-2561162@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261208T180000Z
+DTEND:20261208T200000Z
+SUMMARY:الاتحاد السكندري ضد إنبي
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Alexandria Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: الاتحاد السكندري ضد إ
+ نبي
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561179@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261216T180000Z
+DTEND:20261216T200000Z
+SUMMARY:إنبي ضد طلائع الجيش
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Petrosport Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: إنبي ضد طلائع الجيش
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561181@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261222T150000Z
+DTEND:20261222T170000Z
+SUMMARY:أسيوط للبترول ضد إنبي
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Asyut Petroleum Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: أسيوط للبترول ضد إنبي
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561191@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261227T180000Z
+DTEND:20261227T200000Z
+SUMMARY:إنبي ضد البنك الأهلي
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Petrosport Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: إنبي ضد البنك الأهلي
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561204@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270105T180000Z
+DTEND:20270105T200000Z
+SUMMARY:بتروجت ضد إنبي
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Suez Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: بتروجت ضد إنبي
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561214@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270127T150000Z
+DTEND:20270127T170000Z
+SUMMARY:إنبي ضد المصري البورسعيدي
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Petrosport Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: إنبي ضد المصري البورس
+ عيدي
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561223@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270131T150000Z
+DTEND:20270131T170000Z
+SUMMARY:الجونة ضد إنبي
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Khaled Bichara Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: الجونة ضد إنبي
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561230@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270204T150000Z
+DTEND:20270204T170000Z
+SUMMARY:إنبي ضد سموحة
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Petrosport Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: إنبي ضد سموحة
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561243@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270211T193000Z
+DTEND:20270211T213000Z
+SUMMARY:الزمالك ضد إنبي
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Cairo International Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: الزمالك ضد إنبي
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,166 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Matchaty//Team calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مباريات الجونة - ماتشاتي
+X-WR-TIMEZONE:Africa/Cairo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:tsdb-2561161@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261208T150000Z
+DTEND:20261208T170000Z
+SUMMARY:البنك الأهلي ضد الجونة
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Cairo International Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: البنك الأهلي ضد الجون
+ ة
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561173@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261215T150000Z
+DTEND:20261215T170000Z
+SUMMARY:الجونة ضد أبو قير للأسمدة
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Khaled Bichara Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: الجونة ضد أبو قير للأ
+ سمدة
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561184@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261223T150000Z
+DTEND:20261223T170000Z
+SUMMARY:المصري البورسعيدي ضد الجونة
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Suez Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: المصري البورسعيدي ضد 
+ الجونة
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561190@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261227T150000Z
+DTEND:20261227T170000Z
+SUMMARY:الجونة ضد غزل المحلة
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Khaled Bichara Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: الجونة ضد غزل المحلة
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561203@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270105T150000Z
+DTEND:20270105T170000Z
+SUMMARY:الجونة ضد الأهلي
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Khaled Bichara Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: الجونة ضد الأهلي
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561215@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270127T150000Z
+DTEND:20270127T170000Z
+SUMMARY:طلائع الجيش ضد الجونة
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Gehaz El Reyada Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: طلائع الجيش ضد الجونة
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561223@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270131T150000Z
+DTEND:20270131T170000Z
+SUMMARY:الجونة ضد إنبي
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Khaled Bichara Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: الجونة ضد إنبي
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561232@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270205T150000Z
+DTEND:20270205T170000Z
+SUMMARY:وادي دجلة ضد الجونة
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Petrosport Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: وادي دجلة ضد الجونة
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561241@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270210T193000Z
+DTEND:20270210T213000Z
+SUMMARY:الجونة ضد زد
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Khaled Bichara Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: الجونة ضد زد
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

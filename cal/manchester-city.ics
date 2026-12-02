@@ -1,0 +1,82 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Matchaty//Team calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مباريات مانشستر سيتي - ماتشاتي
+X-WR-TIMEZONE:Africa/Cairo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:espn-401879218@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261202T193000Z
+DTEND:20261202T213000Z
+SUMMARY:مانشستر سيتي ضد ليدز يونايتد
+DESCRIPTION:الدوري الإنجليزي الممتاز\nالمواعي
+ د من مصادر مجانية وممكن تتغير. تفاصيل أكت
+ ر: matchaty.pages.dev
+LOCATION:Etihad Stadium\, Manchester
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: مانشستر سيتي ضد ليدز 
+ يونايتد
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401879214@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261205T200000Z
+DTEND:20261205T220000Z
+SUMMARY:برينتفورد ضد مانشستر سيتي
+DESCRIPTION:الدوري الإنجليزي الممتاز\nالمواعي
+ د من مصادر مجانية وممكن تتغير. تفاصيل أكت
+ ر: matchaty.pages.dev
+LOCATION:Gtech Community Stadium\, Brentford
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: برينتفورد ضد مانشستر 
+ سيتي
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401915285@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261208T200000Z
+DTEND:20261208T220000Z
+SUMMARY:برشلونة ضد مانشستر سيتي
+DESCRIPTION:دوري أبطال أوروبا\nالمواعيد من مصا
+ در مجانية وممكن تتغير. تفاصيل أكتر: matchaty.p
+ ages.dev
+LOCATION:Spotify Camp Nou\, Barcelona
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: برشلونة ضد مانشستر سي
+ تي
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401878742@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261212T173000Z
+DTEND:20261212T193000Z
+SUMMARY:مانشستر سيتي ضد تشيلسي
+DESCRIPTION:الدوري الإنجليزي الممتاز\nالمواعي
+ د من مصادر مجانية وممكن تتغير. تفاصيل أكت
+ ر: matchaty.pages.dev
+LOCATION:Etihad Stadium\, Manchester
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: مانشستر سيتي ضد تشيلس
+ ي
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

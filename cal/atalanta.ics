@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Matchaty//Team calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مباريات أتالانتا - ماتشاتي
+X-WR-TIMEZONE:Africa/Cairo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:espn-401875095@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261130T173000Z
+DTEND:20261130T193000Z
+SUMMARY:ليتشي ضد أتالانتا
+DESCRIPTION:الدوري الإيطالي\nالمواعيد من مصادر
+  مجانية وممكن تتغير. تفاصيل أكتر: matchaty.pages
+ .dev
+LOCATION:Via Del Mare\, Lecce
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: ليتشي ضد أتالانتا
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401875029@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261206T140000Z
+DTEND:20261206T160000Z
+SUMMARY:لاتسيو ضد أتالانتا
+DESCRIPTION:الدوري الإيطالي\nالمواعيد من مصادر
+  مجانية وممكن تتغير. تفاصيل أكتر: matchaty.pages
+ .dev
+LOCATION:Olimpico\, Roma
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: لاتسيو ضد أتالانتا
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401915734@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261210T174500Z
+DTEND:20261210T194500Z
+SUMMARY:ماتش أتالانتا
+DESCRIPTION:دوري المؤتمر الأوروبي\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Skonto Stadions\, Riga
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: ماتش أتالانتا
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

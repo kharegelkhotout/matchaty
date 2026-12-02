@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Matchaty//Team calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مباريات بورنموث - ماتشاتي
+X-WR-TIMEZONE:Africa/Cairo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:espn-401879223@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261202T201500Z
+DTEND:20261202T221500Z
+SUMMARY:بورنموث ضد برايتون
+DESCRIPTION:الدوري الإنجليزي الممتاز\nالمواعي
+ د من مصادر مجانية وممكن تتغير. تفاصيل أكت
+ ر: matchaty.pages.dev
+LOCATION:Vitality Stadium\, Bournemouth
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: بورنموث ضد برايتون
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401879216@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261205T150000Z
+DTEND:20261205T170000Z
+SUMMARY:بورنموث ضد هال سيتي
+DESCRIPTION:الدوري الإنجليزي الممتاز\nالمواعي
+ د من مصادر مجانية وممكن تتغير. تفاصيل أكت
+ ر: matchaty.pages.dev
+LOCATION:Vitality Stadium\, Bournemouth
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: بورنموث ضد هال سيتي
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401915488@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261210T200000Z
+DTEND:20261210T220000Z
+SUMMARY:بورنموث ضد فيكتوريا بلزن
+DESCRIPTION:الدوري الأوروبي\nالمواعيد من مصادر
+  مجانية وممكن تتغير. تفاصيل أكتر: matchaty.pages
+ .dev
+LOCATION:Vitality Stadium\, Bournemouth
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: بورنموث ضد فيكتوريا ب
+ لزن
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

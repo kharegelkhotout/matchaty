@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Matchaty//Team calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مباريات الأهلي طرابلس - ماتشاتي
+X-WR-TIMEZONE:Africa/Cairo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:espn-401932104@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261205T190000Z
+DTEND:20261205T210000Z
+SUMMARY:الأهلي طرابلس ضد الجيش الملكي
+DESCRIPTION:كأس الكونفدرالية الأفريقية\nالموا
+ عيد من مصادر مجانية وممكن تتغير. تفاصيل أ
+ كتر: matchaty.pages.dev
+LOCATION:11 June Stadium\, Tripoli
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: الأهلي طرابلس ضد الجي
+ ش الملكي
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

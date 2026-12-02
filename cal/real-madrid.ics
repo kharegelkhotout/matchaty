@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Matchaty//Team calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مباريات ريال مدريد - ماتشاتي
+X-WR-TIMEZONE:Africa/Cairo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:espn-401882698@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261202T180000Z
+DTEND:20261202T200000Z
+SUMMARY:ريال سوسيداد ضد ريال مدريد
+DESCRIPTION:الدوري الإسباني\nالمواعيد من مصادر
+  مجانية وممكن تتغير. تفاصيل أكتر: matchaty.pages
+ .dev
+LOCATION:Reale Arena\, San Sebastian
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: ريال سوسيداد ضد ريال 
+ مدريد
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401882785@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261206T151500Z
+DTEND:20261206T171500Z
+SUMMARY:أتلتيك بيلباو ضد ريال مدريد
+DESCRIPTION:الدوري الإسباني\nالمواعيد من مصادر
+  مجانية وممكن تتغير. تفاصيل أكتر: matchaty.pages
+ .dev
+LOCATION:San Mamés\, Bilbao
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: أتلتيك بيلباو ضد ريال
+  مدريد
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401915367@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261209T200000Z
+DTEND:20261209T220000Z
+SUMMARY:أرسنال ضد ريال مدريد
+DESCRIPTION:دوري أبطال أوروبا\nالمواعيد من مصا
+ در مجانية وممكن تتغير. تفاصيل أكتر: matchaty.p
+ ages.dev
+LOCATION:Emirates Stadium\, London
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: أرسنال ضد ريال مدريد
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

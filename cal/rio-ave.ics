@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Matchaty//Team calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مباريات ريو آفي - ماتشاتي
+X-WR-TIMEZONE:Africa/Cairo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:espn-401885378@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261206T153000Z
+DTEND:20261206T173000Z
+SUMMARY:ريو آفي ضد كازا بيا
+DESCRIPTION:الدوري البرتغالي\nالمواعيد من مصاد
+ ر مجانية وممكن تتغير. تفاصيل أكتر: matchaty.pag
+ es.dev
+LOCATION:Estádio do Rio Ave\, Vila do Conde
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: ريو آفي ضد كازا بيا
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401885371@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261212T180000Z
+DTEND:20261212T200000Z
+SUMMARY:ماتش ريو آفي
+DESCRIPTION:الدوري البرتغالي\nالمواعيد من مصاد
+ ر مجانية وممكن تتغير. تفاصيل أكتر: matchaty.pag
+ es.dev
+LOCATION:Estádio do Marítimo\, Funchal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: ماتش ريو آفي
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

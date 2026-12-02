@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Matchaty//Team calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مباريات إيبسويتش تاون - ماتشاتي
+X-WR-TIMEZONE:Africa/Cairo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:espn-401879221@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261201T200000Z
+DTEND:20261201T220000Z
+SUMMARY:كوفنتري سيتي ضد إيبسويتش تاون
+DESCRIPTION:الدوري الإنجليزي الممتاز\nالمواعي
+ د من مصادر مجانية وممكن تتغير. تفاصيل أكت
+ ر: matchaty.pages.dev
+LOCATION:Coventry Building Society Arena\, Coventry
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: كوفنتري سيتي ضد إيبسو
+ يتش تاون
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401879211@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261205T150000Z
+DTEND:20261205T170000Z
+SUMMARY:ليدز يونايتد ضد إيبسويتش تاون
+DESCRIPTION:الدوري الإنجليزي الممتاز\nالمواعي
+ د من مصادر مجانية وممكن تتغير. تفاصيل أكت
+ ر: matchaty.pages.dev
+LOCATION:Elland Road\, Leeds
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: ليدز يونايتد ضد إيبسو
+ يتش تاون
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401878744@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261212T150000Z
+DTEND:20261212T170000Z
+SUMMARY:إيبسويتش تاون ضد نيوكاسل يونايتد
+DESCRIPTION:الدوري الإنجليزي الممتاز\nالمواعي
+ د من مصادر مجانية وممكن تتغير. تفاصيل أكت
+ ر: matchaty.pages.dev
+LOCATION:Portman Road\, Ipswich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: إيبسويتش تاون ضد نيوك
+ اسل يونايتد
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

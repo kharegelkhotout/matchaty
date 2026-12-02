@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Matchaty//Team calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مباريات الفتح - ماتشاتي
+X-WR-TIMEZONE:Africa/Cairo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:espn-401900868@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261205T121500Z
+DTEND:20261205T141500Z
+SUMMARY:الفيحاء ضد الفتح
+DESCRIPTION:الدوري السعودي للمحترفين\nالمواعي
+ د من مصادر مجانية وممكن تتغير. تفاصيل أكت
+ ر: matchaty.pages.dev
+LOCATION:King Abdullah Sport City Stadium\, Buraidah
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: الفيحاء ضد الفتح
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900857@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261211T114000Z
+DTEND:20261211T134000Z
+SUMMARY:القادسية ضد الفتح
+DESCRIPTION:الدوري السعودي للمحترفين\nالمواعي
+ د من مصادر مجانية وممكن تتغير. تفاصيل أكت
+ ر: matchaty.pages.dev
+LOCATION:Prince Mohammed Bin Fahd Stadium\, Dammam
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: القادسية ضد الفتح
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

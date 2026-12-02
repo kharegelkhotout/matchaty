@@ -1,0 +1,169 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Matchaty//Team calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مباريات وادي دجلة - ماتشاتي
+X-WR-TIMEZONE:Africa/Cairo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:tsdb-2561160@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261208T150000Z
+DTEND:20261208T170000Z
+SUMMARY:طلائع الجيش ضد وادي دجلة
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Gehaz El Reyada Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: طلائع الجيش ضد وادي د
+ جلة
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561175@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261215T180000Z
+DTEND:20261215T200000Z
+SUMMARY:وادي دجلة ضد سيراميكا كليوباترا
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Petrosport Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: وادي دجلة ضد سيراميكا
+  كليوباترا
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561180@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261222T150000Z
+DTEND:20261222T170000Z
+SUMMARY:أبو قير للأسمدة ضد وادي دجلة
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Alexandria Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: أبو قير للأسمدة ضد وا
+ دي دجلة
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561196@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261229T150000Z
+DTEND:20261229T170000Z
+SUMMARY:وادي دجلة ضد أسيوط للبترول
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Petrosport Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: وادي دجلة ضد أسيوط لل
+ بترول
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561201@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270104T180000Z
+DTEND:20270104T200000Z
+SUMMARY:الزمالك ضد وادي دجلة
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Cairo International Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: الزمالك ضد وادي دجلة
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561212@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270126T180000Z
+DTEND:20270126T200000Z
+SUMMARY:وادي دجلة ضد غزل المحلة
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Petrosport Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: وادي دجلة ضد غزل المح
+ لة
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561220@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270130T150000Z
+DTEND:20270130T170000Z
+SUMMARY:سموحة ضد وادي دجلة
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Alexandria Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: سموحة ضد وادي دجلة
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561232@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270205T150000Z
+DTEND:20270205T170000Z
+SUMMARY:وادي دجلة ضد الجونة
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Petrosport Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: وادي دجلة ضد الجونة
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561247@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270212T193000Z
+DTEND:20270212T213000Z
+SUMMARY:المصري البورسعيدي ضد وادي دجلة
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Suez Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: المصري البورسعيدي ضد 
+ وادي دجلة
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

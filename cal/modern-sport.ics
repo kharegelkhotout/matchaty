@@ -1,0 +1,169 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Matchaty//Team calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مباريات مودرن سبورت - ماتشاتي
+X-WR-TIMEZONE:Africa/Cairo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:tsdb-2561166@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261209T180000Z
+DTEND:20261209T200000Z
+SUMMARY:مودرن سبورت ضد القناة
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Al Salam Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: مودرن سبورت ضد القناة
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561177@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261216T150000Z
+DTEND:20261216T170000Z
+SUMMARY:المقاولون العرب ضد مودرن سبورت
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Al-Mokawloon al-Arab Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: المقاولون العرب ضد مو
+ درن سبورت
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561188@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261224T180000Z
+DTEND:20261224T200000Z
+SUMMARY:بتروجت ضد مودرن سبورت
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Suez Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: بتروجت ضد مودرن سبورت
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561192@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261227T180000Z
+DTEND:20261227T200000Z
+SUMMARY:مودرن سبورت ضد المصري البورسعيدي
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Al Salam Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: مودرن سبورت ضد المصري
+  البورسعيدي
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561202@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270104T180000Z
+DTEND:20270104T200000Z
+SUMMARY:سموحة ضد مودرن سبورت
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Alexandria Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: سموحة ضد مودرن سبورت
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561211@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270126T150000Z
+DTEND:20270126T170000Z
+SUMMARY:مودرن سبورت ضد أبو قير للأسمدة
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Al Salam Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: مودرن سبورت ضد أبو قي
+ ر للأسمدة
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561222@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270131T150000Z
+DTEND:20270131T170000Z
+SUMMARY:الزمالك ضد مودرن سبورت
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Cairo International Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: الزمالك ضد مودرن سبور
+ ت
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561231@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270204T180000Z
+DTEND:20270204T200000Z
+SUMMARY:مودرن سبورت ضد بيراميدز
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Al Salam Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: مودرن سبورت ضد بيرامي
+ دز
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561242@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270210T193000Z
+DTEND:20270210T213000Z
+SUMMARY:البنك الأهلي ضد مودرن سبورت
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Cairo International Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: البنك الأهلي ضد مودرن
+  سبورت
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

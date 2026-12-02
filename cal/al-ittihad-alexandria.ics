@@ -1,0 +1,173 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Matchaty//Team calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مباريات الاتحاد السكندري - ماتشات
+ ي
+X-WR-TIMEZONE:Africa/Cairo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:tsdb-2561162@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261208T180000Z
+DTEND:20261208T200000Z
+SUMMARY:الاتحاد السكندري ضد إنبي
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Alexandria Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: الاتحاد السكندري ضد إ
+ نبي
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561176@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261215T180000Z
+DTEND:20261215T200000Z
+SUMMARY:القناة ضد الاتحاد السكندري
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Suez Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: القناة ضد الاتحاد الس
+ كندري
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561187@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261224T150000Z
+DTEND:20261224T170000Z
+SUMMARY:الاتحاد السكندري ضد زد
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Alexandria Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: الاتحاد السكندري ضد ز
+ د
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561199@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261229T180000Z
+DTEND:20261229T200000Z
+SUMMARY:الأهلي ضد الاتحاد السكندري
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Cairo International Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: الأهلي ضد الاتحاد الس
+ كندري
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561209@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270106T180000Z
+DTEND:20270106T200000Z
+SUMMARY:البنك الأهلي ضد الاتحاد السكندري
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Cairo International Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: البنك الأهلي ضد الاتح
+ اد السكندري
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561213@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270126T180000Z
+DTEND:20270126T200000Z
+SUMMARY:الاتحاد السكندري ضد سموحة
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Alexandria Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: الاتحاد السكندري ضد س
+ موحة
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561225@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270131T180000Z
+DTEND:20270131T200000Z
+SUMMARY:بيراميدز ضد الاتحاد السكندري
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:30 June Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: بيراميدز ضد الاتحاد ا
+ لسكندري
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561233@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270205T150000Z
+DTEND:20270205T170000Z
+SUMMARY:الاتحاد السكندري ضد بتروجت
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Alexandria Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: الاتحاد السكندري ضد ب
+ تروجت
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561248@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270212T193000Z
+DTEND:20270212T213000Z
+SUMMARY:الاتحاد السكندري ضد المقاولون العرب
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Alexandria Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: الاتحاد السكندري ضد ا
+ لمقاولون العرب
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

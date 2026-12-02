@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Matchaty//Team calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مباريات تفينتي - ماتشاتي
+X-WR-TIMEZONE:Africa/Cairo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:espn-401875525@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261206T133000Z
+DTEND:20261206T153000Z
+SUMMARY:جو أهيد إيغلز ضد تفينتي
+DESCRIPTION:الدوري الهولندي\nالمواعيد من مصادر
+  مجانية وممكن تتغير. تفاصيل أكتر: matchaty.pages
+ .dev
+LOCATION:De Adelaarshorst\, Deventer
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: جو أهيد إيغلز ضد تفين
+ تي
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401915795@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261210T200000Z
+DTEND:20261210T220000Z
+SUMMARY:ماتش تفينتي
+DESCRIPTION:دوري المؤتمر الأوروبي\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Cepheus Park Randers\, Randers
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: ماتش تفينتي
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

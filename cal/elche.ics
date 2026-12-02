@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Matchaty//Team calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مباريات إلتشي - ماتشاتي
+X-WR-TIMEZONE:Africa/Cairo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:espn-401936408@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261201T200000Z
+DTEND:20261201T220000Z
+SUMMARY:ماتش إلتشي
+DESCRIPTION:None\nالمواعيد من مصادر مجانية وممكن 
+ تتغير. تفاصيل أكتر: matchaty.pages.dev
+LOCATION:Estadio Cartagonova\, Cartagena
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: ماتش إلتشي
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401882781@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261206T130000Z
+DTEND:20261206T150000Z
+SUMMARY:أوساسونا ضد إلتشي
+DESCRIPTION:الدوري الإسباني\nالمواعيد من مصادر
+  مجانية وممكن تتغير. تفاصيل أكتر: matchaty.pages
+ .dev
+LOCATION:El Sadar\, Pamplona
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: أوساسونا ضد إلتشي
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401882773@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261211T200000Z
+DTEND:20261211T220000Z
+SUMMARY:إلتشي ضد إشبيلية
+DESCRIPTION:الدوري الإسباني\nالمواعيد من مصادر
+  مجانية وممكن تتغير. تفاصيل أكتر: matchaty.pages
+ .dev
+LOCATION:Estadio Martínez Valero\, Elche
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: إلتشي ضد إشبيلية
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

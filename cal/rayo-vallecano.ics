@@ -1,0 +1,80 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Matchaty//Team calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مباريات رايو فاييكانو - ماتشاتي
+X-WR-TIMEZONE:Africa/Cairo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:espn-401936400@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261201T200000Z
+DTEND:20261201T220000Z
+SUMMARY:ماتش رايو فاييكانو
+DESCRIPTION:None\nالمواعيد من مصادر مجانية وممكن 
+ تتغير. تفاصيل أكتر: matchaty.pages.dev
+LOCATION:Camp Municipal de Futbol Nou Sardenya\, Barcelona
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: ماتش رايو فاييكانو
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401882779@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261205T151500Z
+DTEND:20261205T171500Z
+SUMMARY:رايو فاييكانو ضد ليفانتي
+DESCRIPTION:الدوري الإسباني\nالمواعيد من مصادر
+  مجانية وممكن تتغير. تفاصيل أكتر: matchaty.pages
+ .dev
+LOCATION:Estadio de Vallecas\, Madrid
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: رايو فاييكانو ضد ليفا
+ نتي
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401882849@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261209T190000Z
+DTEND:20261209T210000Z
+SUMMARY:رايو فاييكانو ضد أتلتيك بيلباو
+DESCRIPTION:الدوري الإسباني\nالمواعيد من مصادر
+  مجانية وممكن تتغير. تفاصيل أكتر: matchaty.pages
+ .dev
+LOCATION:Estadio de Vallecas\, Madrid
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: رايو فاييكانو ضد أتلت
+ يك بيلباو
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401882767@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261212T151500Z
+DTEND:20261212T171500Z
+SUMMARY:فياريال ضد رايو فاييكانو
+DESCRIPTION:الدوري الإسباني\nالمواعيد من مصادر
+  مجانية وممكن تتغير. تفاصيل أكتر: matchaty.pages
+ .dev
+LOCATION:Estadio de la Cerámica\, Villarreal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: فياريال ضد رايو فاييك
+ انو
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

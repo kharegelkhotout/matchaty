@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Matchaty//Team calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مباريات راسينغ سانتاندير - ماتشات
+ ي
+X-WR-TIMEZONE:Africa/Cairo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:espn-401936401@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261201T180000Z
+DTEND:20261201T200000Z
+SUMMARY:ماتش راسينغ سانتاندير
+DESCRIPTION:None\nالمواعيد من مصادر مجانية وممكن 
+ تتغير. تفاصيل أكتر: matchaty.pages.dev
+LOCATION:Camp Nou Municipal\, Reus
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: ماتش راسينغ سانتاندي
+ ر
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401882780@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261205T130000Z
+DTEND:20261205T150000Z
+SUMMARY:راسينغ سانتاندير ضد ديبورتيفو لا كور
+ ونا
+DESCRIPTION:الدوري الإسباني\nالمواعيد من مصادر
+  مجانية وممكن تتغير. تفاصيل أكتر: matchaty.pages
+ .dev
+LOCATION:El Sardineros\, Santander
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: راسينغ سانتاندير ضد د
+ يبورتيفو لا كورونا
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401882775@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261212T200000Z
+DTEND:20261212T220000Z
+SUMMARY:ريال بيتيس ضد راسينغ سانتاندير
+DESCRIPTION:الدوري الإسباني\nالمواعيد من مصادر
+  مجانية وممكن تتغير. تفاصيل أكتر: matchaty.pages
+ .dev
+LOCATION:Estadio La Cartuja\, Sevilla
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: ريال بيتيس ضد راسينغ 
+ سانتاندير
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

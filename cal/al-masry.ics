@@ -1,0 +1,174 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Matchaty//Team calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مباريات المصري البورسعيدي - ماتشا
+ تي
+X-WR-TIMEZONE:Africa/Cairo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:tsdb-2561165@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261209T180000Z
+DTEND:20261209T200000Z
+SUMMARY:الزمالك ضد المصري البورسعيدي
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Cairo International Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: الزمالك ضد المصري الب
+ ورسعيدي
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561178@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261216T180000Z
+DTEND:20261216T200000Z
+SUMMARY:المصري البورسعيدي ضد غزل المحلة
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Suez Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: المصري البورسعيدي ضد 
+ غزل المحلة
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561184@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261223T150000Z
+DTEND:20261223T170000Z
+SUMMARY:المصري البورسعيدي ضد الجونة
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Suez Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: المصري البورسعيدي ضد 
+ الجونة
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561192@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261227T180000Z
+DTEND:20261227T200000Z
+SUMMARY:مودرن سبورت ضد المصري البورسعيدي
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Al Salam Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: مودرن سبورت ضد المصري
+  البورسعيدي
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561208@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270106T180000Z
+DTEND:20270106T200000Z
+SUMMARY:المصري البورسعيدي ضد سيراميكا كليوب
+ اترا
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Suez Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: المصري البورسعيدي ضد 
+ سيراميكا كليوباترا
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561214@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270127T150000Z
+DTEND:20270127T170000Z
+SUMMARY:إنبي ضد المصري البورسعيدي
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Petrosport Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: إنبي ضد المصري البورس
+ عيدي
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561224@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270131T180000Z
+DTEND:20270131T200000Z
+SUMMARY:المصري البورسعيدي ضد زد
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Suez Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: المصري البورسعيدي ضد 
+ زد
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561239@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270206T180000Z
+DTEND:20270206T200000Z
+SUMMARY:الأهلي ضد المصري البورسعيدي
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Cairo International Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: الأهلي ضد المصري البو
+ رسعيدي
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561247@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270212T193000Z
+DTEND:20270212T213000Z
+SUMMARY:المصري البورسعيدي ضد وادي دجلة
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Suez Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: المصري البورسعيدي ضد 
+ وادي دجلة
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

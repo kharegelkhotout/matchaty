@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Matchaty//Team calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مباريات بورتو - ماتشاتي
+X-WR-TIMEZONE:Africa/Cairo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:espn-401885377@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261205T180000Z
+DTEND:20261205T200000Z
+SUMMARY:ماتش بورتو
+DESCRIPTION:الدوري البرتغالي\nالمواعيد من مصاد
+ ر مجانية وممكن تتغير. تفاصيل أكتر: matchaty.pag
+ es.dev
+LOCATION:Estádio de São Miguel\, Ponta Delgada
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: ماتش بورتو
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401915369@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261209T200000Z
+DTEND:20261209T220000Z
+SUMMARY:ليفربول ضد بورتو
+DESCRIPTION:دوري أبطال أوروبا\nالمواعيد من مصا
+ در مجانية وممكن تتغير. تفاصيل أكتر: matchaty.p
+ ages.dev
+LOCATION:Anfield\, Liverpool
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: ليفربول ضد بورتو
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

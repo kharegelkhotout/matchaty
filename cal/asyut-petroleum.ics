@@ -1,0 +1,170 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Matchaty//Team calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مباريات أسيوط للبترول - ماتشاتي
+X-WR-TIMEZONE:Africa/Cairo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:tsdb-2561167@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261210T150000Z
+DTEND:20261210T170000Z
+SUMMARY:أسيوط للبترول ضد زد
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Asyut Petroleum Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: أسيوط للبترول ضد زد
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561174@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261215T150000Z
+DTEND:20261215T170000Z
+SUMMARY:الأهلي ضد أسيوط للبترول
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Cairo International Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: الأهلي ضد أسيوط للبتر
+ ول
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561181@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261222T150000Z
+DTEND:20261222T170000Z
+SUMMARY:أسيوط للبترول ضد إنبي
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Asyut Petroleum Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: أسيوط للبترول ضد إنبي
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561196@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261229T150000Z
+DTEND:20261229T170000Z
+SUMMARY:وادي دجلة ضد أسيوط للبترول
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Petrosport Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: وادي دجلة ضد أسيوط لل
+ بترول
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561207@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270106T150000Z
+DTEND:20270106T170000Z
+SUMMARY:أسيوط للبترول ضد طلائع الجيش
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Asyut Petroleum Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: أسيوط للبترول ضد طلائ
+ ع الجيش
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561210@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270126T150000Z
+DTEND:20270126T170000Z
+SUMMARY:سيراميكا كليوباترا ضد أسيوط للبترول
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Suez Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: سيراميكا كليوباترا ض
+ د أسيوط للبترول
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561227@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270201T150000Z
+DTEND:20270201T170000Z
+SUMMARY:أسيوط للبترول ضد القناة
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Asyut Petroleum Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: أسيوط للبترول ضد القن
+ اة
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561236@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270206T150000Z
+DTEND:20270206T170000Z
+SUMMARY:المقاولون العرب ضد أسيوط للبترول
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Al-Mokawloon al-Arab Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: المقاولون العرب ضد أس
+ يوط للبترول
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561240@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270210T193000Z
+DTEND:20270210T213000Z
+SUMMARY:بيراميدز ضد أسيوط للبترول
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:30 June Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: بيراميدز ضد أسيوط للب
+ ترول
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Matchaty//Team calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مباريات ملقة - ماتشاتي
+X-WR-TIMEZONE:Africa/Cairo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:espn-401936407@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261203T200000Z
+DTEND:20261203T220000Z
+SUMMARY:ماتش ملقة
+DESCRIPTION:None\nالمواعيد من مصادر مجانية وممكن 
+ تتغير. تفاصيل أكتر: matchaty.pages.dev
+LOCATION:Estadio La Isla\, Logroño
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: ماتش ملقة
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401882778@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261207T200000Z
+DTEND:20261207T220000Z
+SUMMARY:إشبيلية ضد ملقة
+DESCRIPTION:الدوري الإسباني\nالمواعيد من مصادر
+  مجانية وممكن تتغير. تفاصيل أكتر: matchaty.pages
+ .dev
+LOCATION:Ramón Sánchez Pizjuán Stadium\, Sevilla
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: إشبيلية ضد ملقة
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401882770@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261212T173000Z
+DTEND:20261212T193000Z
+SUMMARY:ملقة ضد برشلونة
+DESCRIPTION:الدوري الإسباني\nالمواعيد من مصادر
+  مجانية وممكن تتغير. تفاصيل أكتر: matchaty.pages
+ .dev
+LOCATION:La Rosaleda\, Malaga
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: ملقة ضد برشلونة
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

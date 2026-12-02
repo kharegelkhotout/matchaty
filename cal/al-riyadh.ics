@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Matchaty//Team calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مباريات الرياض - ماتشاتي
+X-WR-TIMEZONE:Africa/Cairo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:espn-401900865@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261205T144000Z
+DTEND:20261205T164000Z
+SUMMARY:الرياض ضد الحزم
+DESCRIPTION:الدوري السعودي للمحترفين\nالمواعي
+ د من مصادر مجانية وممكن تتغير. تفاصيل أكت
+ ر: matchaty.pages.dev
+LOCATION:Prince Faisal bin Fahd Stadium\, King Fahd International Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: الرياض ضد الحزم
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900862@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261210T123000Z
+DTEND:20261210T143000Z
+SUMMARY:أبها ضد الرياض
+DESCRIPTION:الدوري السعودي للمحترفين\nالمواعي
+ د من مصادر مجانية وممكن تتغير. تفاصيل أكت
+ ر: matchaty.pages.dev
+LOCATION:Prince Sultan bin Abdulaziz Sports City Stadium\, Abha
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: أبها ضد الرياض
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

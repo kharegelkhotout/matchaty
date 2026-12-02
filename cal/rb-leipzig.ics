@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Matchaty//Team calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مباريات لايبزيغ - ماتشاتي
+X-WR-TIMEZONE:Africa/Cairo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:espn-401932936@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261202T170000Z
+DTEND:20261202T190000Z
+SUMMARY:باير ليفركوزن ضد لايبزيغ
+DESCRIPTION:كأس ألمانيا\nالمواعيد من مصادر مجا
+ نية وممكن تتغير. تفاصيل أكتر: matchaty.pages.dev
+LOCATION:BayArena\, Leverkusen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: باير ليفركوزن ضد لايب
+ زيغ
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401884717@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261205T143000Z
+DTEND:20261205T163000Z
+SUMMARY:لايبزيغ ضد ماينز
+DESCRIPTION:الدوري الألماني\nالمواعيد من مصادر
+  مجانية وممكن تتغير. تفاصيل أكتر: matchaty.pages
+ .dev
+LOCATION:Red Bull Arena\, Leipzig
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: لايبزيغ ضد ماينز
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401915371@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261208T200000Z
+DTEND:20261208T220000Z
+SUMMARY:مانشستر يونايتد ضد لايبزيغ
+DESCRIPTION:دوري أبطال أوروبا\nالمواعيد من مصا
+ در مجانية وممكن تتغير. تفاصيل أكتر: matchaty.p
+ ages.dev
+LOCATION:Old Trafford\, Manchester
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: مانشستر يونايتد ضد لا
+ يبزيغ
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401884703@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261212T143000Z
+DTEND:20261212T163000Z
+SUMMARY:كولن ضد لايبزيغ
+DESCRIPTION:الدوري الألماني\nالمواعيد من مصادر
+  مجانية وممكن تتغير. تفاصيل أكتر: matchaty.pages
+ .dev
+LOCATION:RheinEnergieStadion\, Cologne
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: كولن ضد لايبزيغ
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

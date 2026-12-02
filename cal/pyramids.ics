@@ -1,0 +1,168 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Matchaty//Team calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مباريات بيراميدز - ماتشاتي
+X-WR-TIMEZONE:Africa/Cairo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:tsdb-2561164@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261209T150000Z
+DTEND:20261209T170000Z
+SUMMARY:بتروجت ضد بيراميدز
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Suez Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: بتروجت ضد بيراميدز
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561171@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261214T180000Z
+DTEND:20261214T200000Z
+SUMMARY:بيراميدز ضد البنك الأهلي
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:30 June Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: بيراميدز ضد البنك الأ
+ هلي
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561186@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261223T180000Z
+DTEND:20261223T200000Z
+SUMMARY:سموحة ضد بيراميدز
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Alexandria Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: سموحة ضد بيراميدز
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561195@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261228T180000Z
+DTEND:20261228T200000Z
+SUMMARY:بيراميدز ضد الزمالك
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:30 June Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: بيراميدز ضد الزمالك
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561200@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270104T150000Z
+DTEND:20270104T170000Z
+SUMMARY:بيراميدز ضد المقاولون العرب
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:30 June Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: بيراميدز ضد المقاولو
+ ن العرب
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561217@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270127T180000Z
+DTEND:20270127T200000Z
+SUMMARY:القناة ضد بيراميدز
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Suez Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: القناة ضد بيراميدز
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561225@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270131T180000Z
+DTEND:20270131T200000Z
+SUMMARY:بيراميدز ضد الاتحاد السكندري
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:30 June Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: بيراميدز ضد الاتحاد ا
+ لسكندري
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561231@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270204T180000Z
+DTEND:20270204T200000Z
+SUMMARY:مودرن سبورت ضد بيراميدز
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Al Salam Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: مودرن سبورت ضد بيرامي
+ دز
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561240@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270210T193000Z
+DTEND:20270210T213000Z
+SUMMARY:بيراميدز ضد أسيوط للبترول
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:30 June Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: بيراميدز ضد أسيوط للب
+ ترول
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

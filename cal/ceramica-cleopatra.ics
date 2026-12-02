@@ -1,0 +1,176 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Matchaty//Team calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مباريات سيراميكا كليوباترا - ماتش
+ اتي
+X-WR-TIMEZONE:Africa/Cairo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:tsdb-2561163@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261208T180000Z
+DTEND:20261208T200000Z
+SUMMARY:سيراميكا كليوباترا ضد المقاولون الع
+ رب
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Suez Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: سيراميكا كليوباترا ض
+ د المقاولون العرب
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561175@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261215T180000Z
+DTEND:20261215T200000Z
+SUMMARY:وادي دجلة ضد سيراميكا كليوباترا
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Petrosport Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: وادي دجلة ضد سيراميكا
+  كليوباترا
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561189@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261224T180000Z
+DTEND:20261224T200000Z
+SUMMARY:سيراميكا كليوباترا ضد الأهلي
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Suez Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: سيراميكا كليوباترا ض
+ د الأهلي
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561198@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261229T180000Z
+DTEND:20261229T200000Z
+SUMMARY:طلائع الجيش ضد سيراميكا كليوباترا
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Gehaz El Reyada Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: طلائع الجيش ضد سيرامي
+ كا كليوباترا
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561208@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270106T180000Z
+DTEND:20270106T200000Z
+SUMMARY:المصري البورسعيدي ضد سيراميكا كليوب
+ اترا
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Suez Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: المصري البورسعيدي ضد 
+ سيراميكا كليوباترا
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561210@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270126T150000Z
+DTEND:20270126T170000Z
+SUMMARY:سيراميكا كليوباترا ضد أسيوط للبترول
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Suez Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: سيراميكا كليوباترا ض
+ د أسيوط للبترول
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561221@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270130T180000Z
+DTEND:20270130T200000Z
+SUMMARY:أبو قير للأسمدة ضد سيراميكا كليوباتر
+ ا
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Alexandria Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: أبو قير للأسمدة ضد سي
+ راميكا كليوباترا
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561235@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270205T180000Z
+DTEND:20270205T200000Z
+SUMMARY:سيراميكا كليوباترا ضد الزمالك
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Suez Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: سيراميكا كليوباترا ض
+ د الزمالك
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561245@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270211T193000Z
+DTEND:20270211T213000Z
+SUMMARY:غزل المحلة ضد سيراميكا كليوباترا
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:El Mahalla Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: غزل المحلة ضد سيراميك
+ ا كليوباترا
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

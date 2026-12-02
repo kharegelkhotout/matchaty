@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Matchaty//Team calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مباريات أتلتيك بيلباو - ماتشاتي
+X-WR-TIMEZONE:Africa/Cairo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:espn-401936399@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261201T200000Z
+DTEND:20261201T220000Z
+SUMMARY:ماتش أتلتيك بيلباو
+DESCRIPTION:None\nالمواعيد من مصادر مجانية وممكن 
+ تتغير. تفاصيل أكتر: matchaty.pages.dev
+LOCATION:Los Pajaritos\, Soria
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: ماتش أتلتيك بيلباو
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401882785@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261206T151500Z
+DTEND:20261206T171500Z
+SUMMARY:أتلتيك بيلباو ضد ريال مدريد
+DESCRIPTION:الدوري الإسباني\nالمواعيد من مصادر
+  مجانية وممكن تتغير. تفاصيل أكتر: matchaty.pages
+ .dev
+LOCATION:San Mamés\, Bilbao
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: أتلتيك بيلباو ضد ريال
+  مدريد
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401882849@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261209T190000Z
+DTEND:20261209T210000Z
+SUMMARY:رايو فاييكانو ضد أتلتيك بيلباو
+DESCRIPTION:الدوري الإسباني\nالمواعيد من مصادر
+  مجانية وممكن تتغير. تفاصيل أكتر: matchaty.pages
+ .dev
+LOCATION:Estadio de Vallecas\, Madrid
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: رايو فاييكانو ضد أتلت
+ يك بيلباو
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

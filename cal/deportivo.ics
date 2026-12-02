@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Matchaty//Team calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مباريات ديبورتيفو لا كورونا - ماتش
+ اتي
+X-WR-TIMEZONE:Africa/Cairo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:espn-401936415@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261202T180000Z
+DTEND:20261202T200000Z
+SUMMARY:ماتش ديبورتيفو لا كورونا
+DESCRIPTION:None\nالمواعيد من مصادر مجانية وممكن 
+ تتغير. تفاصيل أكتر: matchaty.pages.dev
+LOCATION:La Florida\, Portugalete
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: ماتش ديبورتيفو لا كور
+ ونا
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401882780@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261205T130000Z
+DTEND:20261205T150000Z
+SUMMARY:راسينغ سانتاندير ضد ديبورتيفو لا كور
+ ونا
+DESCRIPTION:الدوري الإسباني\nالمواعيد من مصادر
+  مجانية وممكن تتغير. تفاصيل أكتر: matchaty.pages
+ .dev
+LOCATION:El Sardineros\, Santander
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: راسينغ سانتاندير ضد د
+ يبورتيفو لا كورونا
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

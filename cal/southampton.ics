@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Matchaty//Team calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مباريات ساوثهامبتون - ماتشاتي
+X-WR-TIMEZONE:Africa/Cairo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:espn-401880113@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261205T150000Z
+DTEND:20261205T170000Z
+SUMMARY:وولفرهامبتون ضد ساوثهامبتون
+DESCRIPTION:None\nالمواعيد من مصادر مجانية وممكن 
+ تتغير. تفاصيل أكتر: matchaty.pages.dev
+LOCATION:Molineux Stadium\, Wolverhampton
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: وولفرهامبتون ضد ساوث
+ هامبتون
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401880101@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261209T200000Z
+DTEND:20261209T220000Z
+SUMMARY:ساوثهامبتون ضد بيرنلي
+DESCRIPTION:None\nالمواعيد من مصادر مجانية وممكن 
+ تتغير. تفاصيل أكتر: matchaty.pages.dev
+LOCATION:St. Mary's Stadium\, Southampton
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: ساوثهامبتون ضد بيرنل
+ ي
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401880098@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261212T150000Z
+DTEND:20261212T170000Z
+SUMMARY:ماتش ساوثهامبتون
+DESCRIPTION:None\nالمواعيد من مصادر مجانية وممكن 
+ تتغير. تفاصيل أكتر: matchaty.pages.dev
+LOCATION:Cardiff City Stadium\, Cardiff
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: ماتش ساوثهامبتون
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

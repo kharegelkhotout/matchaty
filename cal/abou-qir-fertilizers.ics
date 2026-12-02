@@ -1,0 +1,173 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Matchaty//Team calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مباريات أبو قير للأسمدة - ماتشاتي
+X-WR-TIMEZONE:Africa/Cairo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:tsdb-2561169@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261210T180000Z
+DTEND:20261210T200000Z
+SUMMARY:أبو قير للأسمدة ضد سموحة
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Alexandria Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: أبو قير للأسمدة ضد سم
+ وحة
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561173@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261215T150000Z
+DTEND:20261215T170000Z
+SUMMARY:الجونة ضد أبو قير للأسمدة
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Khaled Bichara Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: الجونة ضد أبو قير للأ
+ سمدة
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561180@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261222T150000Z
+DTEND:20261222T170000Z
+SUMMARY:أبو قير للأسمدة ضد وادي دجلة
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Alexandria Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: أبو قير للأسمدة ضد وا
+ دي دجلة
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561193@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261228T150000Z
+DTEND:20261228T170000Z
+SUMMARY:المقاولون العرب ضد أبو قير للأسمدة
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Al-Mokawloon al-Arab Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: المقاولون العرب ضد أب
+ و قير للأسمدة
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561206@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270106T150000Z
+DTEND:20270106T170000Z
+SUMMARY:أبو قير للأسمدة ضد القناة
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Alexandria Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: أبو قير للأسمدة ضد ال
+ قناة
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561211@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270126T150000Z
+DTEND:20270126T170000Z
+SUMMARY:مودرن سبورت ضد أبو قير للأسمدة
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Al Salam Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: مودرن سبورت ضد أبو قي
+ ر للأسمدة
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561221@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270130T180000Z
+DTEND:20270130T200000Z
+SUMMARY:أبو قير للأسمدة ضد سيراميكا كليوباتر
+ ا
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Alexandria Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: أبو قير للأسمدة ضد سي
+ راميكا كليوباترا
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561238@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270206T180000Z
+DTEND:20270206T200000Z
+SUMMARY:طلائع الجيش ضد أبو قير للأسمدة
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Gehaz El Reyada Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: طلائع الجيش ضد أبو قي
+ ر للأسمدة
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561246@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270211T193000Z
+DTEND:20270211T213000Z
+SUMMARY:أبو قير للأسمدة ضد بتروجت
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Alexandria Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: أبو قير للأسمدة ضد بت
+ روجت
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

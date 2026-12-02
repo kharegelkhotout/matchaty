@@ -1,0 +1,77 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Matchaty//Team calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مباريات كومو - ماتشاتي
+X-WR-TIMEZONE:Africa/Cairo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:espn-401912495@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261202T200000Z
+DTEND:20261202T220000Z
+SUMMARY:كومو ضد كريمونيزي
+DESCRIPTION:كأس إيطاليا\nالمواعيد من مصادر مجا
+ نية وممكن تتغير. تفاصيل أكتر: matchaty.pages.dev
+LOCATION:Giuseppe Sinigaglia\, Como
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: كومو ضد كريمونيزي
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401874975@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261205T140000Z
+DTEND:20261205T160000Z
+SUMMARY:مونزا ضد كومو
+DESCRIPTION:الدوري الإيطالي\nالمواعيد من مصادر
+  مجانية وممكن تتغير. تفاصيل أكتر: matchaty.pages
+ .dev
+LOCATION:U-Power Stadium\, Monza
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: مونزا ضد كومو
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401915283@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261209T174500Z
+DTEND:20261209T194500Z
+SUMMARY:ريال بيتيس ضد كومو
+DESCRIPTION:دوري أبطال أوروبا\nالمواعيد من مصا
+ در مجانية وممكن تتغير. تفاصيل أكتر: matchaty.p
+ ages.dev
+LOCATION:Estadio La Cartuja\, Sevilla
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: ريال بيتيس ضد كومو
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401874821@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261212T194500Z
+DTEND:20261212T214500Z
+SUMMARY:كومو ضد بولونيا
+DESCRIPTION:الدوري الإيطالي\nالمواعيد من مصادر
+  مجانية وممكن تتغير. تفاصيل أكتر: matchaty.pages
+ .dev
+LOCATION:Giuseppe Sinigaglia\, Como
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: كومو ضد بولونيا
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

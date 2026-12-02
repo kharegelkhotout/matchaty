@@ -1,0 +1,170 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Matchaty//Team calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مباريات البنك الأهلي - ماتشاتي
+X-WR-TIMEZONE:Africa/Cairo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:tsdb-2561161@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261208T150000Z
+DTEND:20261208T170000Z
+SUMMARY:البنك الأهلي ضد الجونة
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Cairo International Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: البنك الأهلي ضد الجون
+ ة
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561171@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261214T180000Z
+DTEND:20261214T200000Z
+SUMMARY:بيراميدز ضد البنك الأهلي
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:30 June Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: بيراميدز ضد البنك الأ
+ هلي
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561183@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261222T180000Z
+DTEND:20261222T200000Z
+SUMMARY:البنك الأهلي ضد القناة
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Cairo International Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: البنك الأهلي ضد القنا
+ ة
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561191@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261227T180000Z
+DTEND:20261227T200000Z
+SUMMARY:إنبي ضد البنك الأهلي
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Petrosport Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: إنبي ضد البنك الأهلي
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561209@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270106T180000Z
+DTEND:20270106T200000Z
+SUMMARY:البنك الأهلي ضد الاتحاد السكندري
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Cairo International Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: البنك الأهلي ضد الاتح
+ اد السكندري
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561218@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270128T150000Z
+DTEND:20270128T170000Z
+SUMMARY:المقاولون العرب ضد البنك الأهلي
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Al-Mokawloon al-Arab Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: المقاولون العرب ضد ال
+ بنك الأهلي
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561229@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270201T180000Z
+DTEND:20270201T200000Z
+SUMMARY:البنك الأهلي ضد الأهلي
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Cairo International Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: البنك الأهلي ضد الأهل
+ ي
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561234@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270205T180000Z
+DTEND:20270205T200000Z
+SUMMARY:زد ضد البنك الأهلي
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Cairo International Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: زد ضد البنك الأهلي
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561242@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270210T193000Z
+DTEND:20270210T213000Z
+SUMMARY:البنك الأهلي ضد مودرن سبورت
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Cairo International Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: البنك الأهلي ضد مودرن
+  سبورت
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

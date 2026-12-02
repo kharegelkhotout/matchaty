@@ -1,0 +1,169 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Matchaty//Team calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مباريات طلائع الجيش - ماتشاتي
+X-WR-TIMEZONE:Africa/Cairo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:tsdb-2561160@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261208T150000Z
+DTEND:20261208T170000Z
+SUMMARY:طلائع الجيش ضد وادي دجلة
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Gehaz El Reyada Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: طلائع الجيش ضد وادي د
+ جلة
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561179@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261216T180000Z
+DTEND:20261216T200000Z
+SUMMARY:إنبي ضد طلائع الجيش
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Petrosport Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: إنبي ضد طلائع الجيش
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561185@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261223T180000Z
+DTEND:20261223T200000Z
+SUMMARY:الزمالك ضد طلائع الجيش
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Cairo International Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: الزمالك ضد طلائع الجي
+ ش
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561198@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261229T180000Z
+DTEND:20261229T200000Z
+SUMMARY:طلائع الجيش ضد سيراميكا كليوباترا
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Gehaz El Reyada Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: طلائع الجيش ضد سيرامي
+ كا كليوباترا
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561207@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270106T150000Z
+DTEND:20270106T170000Z
+SUMMARY:أسيوط للبترول ضد طلائع الجيش
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Asyut Petroleum Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: أسيوط للبترول ضد طلائ
+ ع الجيش
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561215@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270127T150000Z
+DTEND:20270127T170000Z
+SUMMARY:طلائع الجيش ضد الجونة
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Gehaz El Reyada Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: طلائع الجيش ضد الجونة
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561228@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270201T180000Z
+DTEND:20270201T200000Z
+SUMMARY:غزل المحلة ضد طلائع الجيش
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:El Mahalla Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: غزل المحلة ضد طلائع ا
+ لجيش
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561238@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270206T180000Z
+DTEND:20270206T200000Z
+SUMMARY:طلائع الجيش ضد أبو قير للأسمدة
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Gehaz El Reyada Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: طلائع الجيش ضد أبو قي
+ ر للأسمدة
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561249@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270212T193000Z
+DTEND:20270212T213000Z
+SUMMARY:الأهلي ضد طلائع الجيش
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Cairo International Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: الأهلي ضد طلائع الجيش
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

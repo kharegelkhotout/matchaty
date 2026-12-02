@@ -1,0 +1,168 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Matchaty//Team calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مباريات غزل المحلة - ماتشاتي
+X-WR-TIMEZONE:Africa/Cairo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:tsdb-2561168@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261210T180000Z
+DTEND:20261210T200000Z
+SUMMARY:غزل المحلة ضد الأهلي
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:El Mahalla Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: غزل المحلة ضد الأهلي
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561178@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261216T180000Z
+DTEND:20261216T200000Z
+SUMMARY:المصري البورسعيدي ضد غزل المحلة
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Suez Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: المصري البورسعيدي ضد 
+ غزل المحلة
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561182@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261222T180000Z
+DTEND:20261222T200000Z
+SUMMARY:غزل المحلة ضد المقاولون العرب
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:El Mahalla Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: غزل المحلة ضد المقاول
+ ون العرب
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561190@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261227T150000Z
+DTEND:20261227T170000Z
+SUMMARY:الجونة ضد غزل المحلة
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Khaled Bichara Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: الجونة ضد غزل المحلة
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561205@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270105T180000Z
+DTEND:20270105T200000Z
+SUMMARY:غزل المحلة ضد زد
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:El Mahalla Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: غزل المحلة ضد زد
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561212@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270126T180000Z
+DTEND:20270126T200000Z
+SUMMARY:وادي دجلة ضد غزل المحلة
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Petrosport Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: وادي دجلة ضد غزل المح
+ لة
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561228@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270201T180000Z
+DTEND:20270201T200000Z
+SUMMARY:غزل المحلة ضد طلائع الجيش
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:El Mahalla Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: غزل المحلة ضد طلائع ا
+ لجيش
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561237@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270206T150000Z
+DTEND:20270206T170000Z
+SUMMARY:القناة ضد غزل المحلة
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Suez Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: القناة ضد غزل المحلة
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561245@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270211T193000Z
+DTEND:20270211T213000Z
+SUMMARY:غزل المحلة ضد سيراميكا كليوباترا
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:El Mahalla Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: غزل المحلة ضد سيراميك
+ ا كليوباترا
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

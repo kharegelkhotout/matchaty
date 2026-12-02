@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Matchaty//Team calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مباريات سندرلاند - ماتشاتي
+X-WR-TIMEZONE:Africa/Cairo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:espn-401879219@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261202T193000Z
+DTEND:20261202T213000Z
+SUMMARY:ليفربول ضد سندرلاند
+DESCRIPTION:الدوري الإنجليزي الممتاز\nالمواعي
+ د من مصادر مجانية وممكن تتغير. تفاصيل أكت
+ ر: matchaty.pages.dev
+LOCATION:Anfield\, Liverpool
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: ليفربول ضد سندرلاند
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401878748@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261206T140000Z
+DTEND:20261206T160000Z
+SUMMARY:نيوكاسل يونايتد ضد سندرلاند
+DESCRIPTION:الدوري الإنجليزي الممتاز\nالمواعي
+ د من مصادر مجانية وممكن تتغير. تفاصيل أكت
+ ر: matchaty.pages.dev
+LOCATION:St. James' Park\, Newcastle-upon-Tyne
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: نيوكاسل يونايتد ضد سن
+ درلاند
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401915493@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261210T200000Z
+DTEND:20261210T220000Z
+SUMMARY:ميلان ضد سندرلاند
+DESCRIPTION:الدوري الأوروبي\nالمواعيد من مصادر
+  مجانية وممكن تتغير. تفاصيل أكتر: matchaty.pages
+ .dev
+LOCATION:San Siro\, Milano
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: ميلان ضد سندرلاند
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Matchaty//Team calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مباريات غلطة سراي - ماتشاتي
+X-WR-TIMEZONE:Africa/Cairo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:espn-401888237@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261130T180000Z
+DTEND:20261130T200000Z
+SUMMARY:بشكتاش ضد غلطة سراي
+DESCRIPTION:الدوري التركي\nالمواعيد من مصادر م
+ جانية وممكن تتغير. تفاصيل أكتر: matchaty.pages.de
+ v
+LOCATION:Vodafone Park\, Istanbul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: بشكتاش ضد غلطة سراي
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401888231@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261204T170000Z
+DTEND:20261204T190000Z
+SUMMARY:ماتش غلطة سراي
+DESCRIPTION:الدوري التركي\nالمواعيد من مصادر م
+ جانية وممكن تتغير. تفاصيل أكتر: matchaty.pages.de
+ v
+LOCATION:RAMS Park\, Istanbul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: ماتش غلطة سراي
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401915289@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261208T200000Z
+DTEND:20261208T220000Z
+SUMMARY:إيه إي كيه أثينا ضد غلطة سراي
+DESCRIPTION:دوري أبطال أوروبا\nالمواعيد من مصا
+ در مجانية وممكن تتغير. تفاصيل أكتر: matchaty.p
+ ages.dev
+LOCATION:OPAP Arena\, Athens
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: إيه إي كيه أثينا ضد غل
+ طة سراي
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401888227@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261212T160000Z
+DTEND:20261212T180000Z
+SUMMARY:ماتش غلطة سراي
+DESCRIPTION:الدوري التركي\nالمواعيد من مصادر م
+ جانية وممكن تتغير. تفاصيل أكتر: matchaty.pages.de
+ v
+LOCATION:Esenyurt Necmi Kadioglu Stadi\, Istanbul
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: ماتش غلطة سراي
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

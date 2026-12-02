@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Matchaty//Team calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مباريات الخلود - ماتشاتي
+X-WR-TIMEZONE:Africa/Cairo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:espn-401900863@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261204T124000Z
+DTEND:20261204T144000Z
+SUMMARY:نيوم ضد الخلود
+DESCRIPTION:الدوري السعودي للمحترفين\nالمواعي
+ د من مصادر مجانية وممكن تتغير. تفاصيل أكت
+ ر: matchaty.pages.dev
+LOCATION:King Khalid Sport City Stadium\, Tabuk
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: نيوم ضد الخلود
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900898@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261207T134000Z
+DTEND:20261207T154000Z
+SUMMARY:أبها ضد الخلود
+DESCRIPTION:الدوري السعودي للمحترفين\nالمواعي
+ د من مصادر مجانية وممكن تتغير. تفاصيل أكت
+ ر: matchaty.pages.dev
+LOCATION:Prince Sultan bin Abdulaziz Sports City Stadium\, Abha
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: أبها ضد الخلود
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900859@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261211T145000Z
+DTEND:20261211T165000Z
+SUMMARY:الخلود ضد الهلال
+DESCRIPTION:الدوري السعودي للمحترفين\nالمواعي
+ د من مصادر مجانية وممكن تتغير. تفاصيل أكت
+ ر: matchaty.pages.dev
+LOCATION:Al-Hazm Club Stadium\, Al-Rass
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: الخلود ضد الهلال
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

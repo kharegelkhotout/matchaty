@@ -1,0 +1,173 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Matchaty//Team calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مباريات المقاولون العرب - ماتشاتي
+X-WR-TIMEZONE:Africa/Cairo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:tsdb-2561163@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261208T180000Z
+DTEND:20261208T200000Z
+SUMMARY:سيراميكا كليوباترا ضد المقاولون الع
+ رب
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Suez Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: سيراميكا كليوباترا ض
+ د المقاولون العرب
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561177@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261216T150000Z
+DTEND:20261216T170000Z
+SUMMARY:المقاولون العرب ضد مودرن سبورت
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Al-Mokawloon al-Arab Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: المقاولون العرب ضد مو
+ درن سبورت
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561182@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261222T180000Z
+DTEND:20261222T200000Z
+SUMMARY:غزل المحلة ضد المقاولون العرب
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:El Mahalla Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: غزل المحلة ضد المقاول
+ ون العرب
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561193@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261228T150000Z
+DTEND:20261228T170000Z
+SUMMARY:المقاولون العرب ضد أبو قير للأسمدة
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Al-Mokawloon al-Arab Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: المقاولون العرب ضد أب
+ و قير للأسمدة
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561200@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270104T150000Z
+DTEND:20270104T170000Z
+SUMMARY:بيراميدز ضد المقاولون العرب
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:30 June Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: بيراميدز ضد المقاولو
+ ن العرب
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561218@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270128T150000Z
+DTEND:20270128T170000Z
+SUMMARY:المقاولون العرب ضد البنك الأهلي
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Al-Mokawloon al-Arab Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: المقاولون العرب ضد ال
+ بنك الأهلي
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561226@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270201T150000Z
+DTEND:20270201T170000Z
+SUMMARY:بتروجت ضد المقاولون العرب
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Suez Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: بتروجت ضد المقاولون ا
+ لعرب
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561236@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270206T150000Z
+DTEND:20270206T170000Z
+SUMMARY:المقاولون العرب ضد أسيوط للبترول
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Al-Mokawloon al-Arab Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: المقاولون العرب ضد أس
+ يوط للبترول
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561248@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270212T193000Z
+DTEND:20270212T213000Z
+SUMMARY:الاتحاد السكندري ضد المقاولون العرب
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Alexandria Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: الاتحاد السكندري ضد ا
+ لمقاولون العرب
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

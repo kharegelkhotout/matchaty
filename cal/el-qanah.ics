@@ -1,0 +1,167 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Matchaty//Team calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مباريات القناة - ماتشاتي
+X-WR-TIMEZONE:Africa/Cairo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:tsdb-2561166@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261209T180000Z
+DTEND:20261209T200000Z
+SUMMARY:مودرن سبورت ضد القناة
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Al Salam Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: مودرن سبورت ضد القناة
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561176@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261215T180000Z
+DTEND:20261215T200000Z
+SUMMARY:القناة ضد الاتحاد السكندري
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Suez Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: القناة ضد الاتحاد الس
+ كندري
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561183@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261222T180000Z
+DTEND:20261222T200000Z
+SUMMARY:البنك الأهلي ضد القناة
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Cairo International Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: البنك الأهلي ضد القنا
+ ة
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561197@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261229T150000Z
+DTEND:20261229T170000Z
+SUMMARY:القناة ضد بتروجت
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Suez Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: القناة ضد بتروجت
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561206@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270106T150000Z
+DTEND:20270106T170000Z
+SUMMARY:أبو قير للأسمدة ضد القناة
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Alexandria Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: أبو قير للأسمدة ضد ال
+ قناة
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561217@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270127T180000Z
+DTEND:20270127T200000Z
+SUMMARY:القناة ضد بيراميدز
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Suez Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: القناة ضد بيراميدز
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561227@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270201T150000Z
+DTEND:20270201T170000Z
+SUMMARY:أسيوط للبترول ضد القناة
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Asyut Petroleum Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: أسيوط للبترول ضد القن
+ اة
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561237@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270206T150000Z
+DTEND:20270206T170000Z
+SUMMARY:القناة ضد غزل المحلة
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Suez Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: القناة ضد غزل المحلة
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tsdb-2561244@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20270211T193000Z
+DTEND:20270211T213000Z
+SUMMARY:سموحة ضد القناة
+DESCRIPTION:الدوري المصري الممتاز\nالمواعيد من
+  مصادر مجانية وممكن تتغير. تفاصيل أكتر: mat
+ chaty.pages.dev
+LOCATION:Alexandria Stadium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: سموحة ضد القناة
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

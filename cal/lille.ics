@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Matchaty//Team calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مباريات ليل - ماتشاتي
+X-WR-TIMEZONE:Africa/Cairo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:espn-401876384@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261205T161500Z
+DTEND:20261205T181500Z
+SUMMARY:ليل ضد أوكسير
+DESCRIPTION:الدوري الفرنسي\nالمواعيد من مصادر 
+ مجانية وممكن تتغير. تفاصيل أكتر: matchaty.pages.
+ dev
+LOCATION:Decathlon Arena - Stade Pierre-Mauroy\, Lille
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: ليل ضد أوكسير
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401915365@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261209T200000Z
+DTEND:20261209T220000Z
+SUMMARY:شتوتغارت ضد ليل
+DESCRIPTION:دوري أبطال أوروبا\nالمواعيد من مصا
+ در مجانية وممكن تتغير. تفاصيل أكتر: matchaty.p
+ ages.dev
+LOCATION:MHPArena\, Stuttgart
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: شتوتغارت ضد ليل
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

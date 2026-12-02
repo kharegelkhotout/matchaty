@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Matchaty//Team calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مباريات نوتنغهام فورست - ماتشاتي
+X-WR-TIMEZONE:Africa/Cairo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:espn-401879220@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261202T193000Z
+DTEND:20261202T213000Z
+SUMMARY:هال سيتي ضد نوتنغهام فورست
+DESCRIPTION:الدوري الإنجليزي الممتاز\nالمواعي
+ د من مصادر مجانية وممكن تتغير. تفاصيل أكت
+ ر: matchaty.pages.dev
+LOCATION:The MKM Stadium\, Hull
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: هال سيتي ضد نوتنغهام 
+ فورست
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401878747@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261205T173000Z
+DTEND:20261205T193000Z
+SUMMARY:نوتنغهام فورست ضد برايتون
+DESCRIPTION:الدوري الإنجليزي الممتاز\nالمواعي
+ د من مصادر مجانية وممكن تتغير. تفاصيل أكت
+ ر: matchaty.pages.dev
+LOCATION:The City Ground\, Nottingham
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: نوتنغهام فورست ضد برا
+ يتون
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

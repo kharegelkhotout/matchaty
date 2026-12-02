@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Matchaty//Team calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مباريات ليفانتي - ماتشاتي
+X-WR-TIMEZONE:Africa/Cairo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:espn-401936411@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261201T180000Z
+DTEND:20261201T200000Z
+SUMMARY:ماتش ليفانتي
+DESCRIPTION:None\nالمواعيد من مصادر مجانية وممكن 
+ تتغير. تفاصيل أكتر: matchaty.pages.dev
+LOCATION:Estadio El Maulí\, Antequera
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: ماتش ليفانتي
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401882779@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261205T151500Z
+DTEND:20261205T171500Z
+SUMMARY:رايو فاييكانو ضد ليفانتي
+DESCRIPTION:الدوري الإسباني\nالمواعيد من مصادر
+  مجانية وممكن تتغير. تفاصيل أكتر: matchaty.pages
+ .dev
+LOCATION:Estadio de Vallecas\, Madrid
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: رايو فاييكانو ضد ليفا
+ نتي
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401882771@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261212T130000Z
+DTEND:20261212T150000Z
+SUMMARY:ليفانتي ضد ألافيس
+DESCRIPTION:الدوري الإسباني\nالمواعيد من مصادر
+  مجانية وممكن تتغير. تفاصيل أكتر: matchaty.pages
+ .dev
+LOCATION:Estadi Ciutat de València\, Manises
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: ليفانتي ضد ألافيس
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

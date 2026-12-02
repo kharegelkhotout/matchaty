@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Matchaty//Team calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مباريات بادربورن - ماتشاتي
+X-WR-TIMEZONE:Africa/Cairo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:espn-401884718@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261204T193000Z
+DTEND:20261204T213000Z
+SUMMARY:بايرن ميونخ ضد بادربورن
+DESCRIPTION:الدوري الألماني\nالمواعيد من مصادر
+  مجانية وممكن تتغير. تفاصيل أكتر: matchaty.pages
+ .dev
+LOCATION:Allianz Arena\, München
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: بايرن ميونخ ضد بادربو
+ رن
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401884701@matchaty.pages.dev
+DTSTAMP:20261130T113346Z
+DTSTART:20261212T143000Z
+DTEND:20261212T163000Z
+SUMMARY:بادربورن ضد إلفرسبيرغ
+DESCRIPTION:الدوري الألماني\nالمواعيد من مصادر
+  مجانية وممكن تتغير. تفاصيل أكتر: matchaty.pages
+ .dev
+LOCATION:Home Deluxe Arena\, Paderborn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد ٣٠ دقيقة: بادربورن ضد إلفرسبير
+ غ
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
