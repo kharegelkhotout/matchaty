@@ -1,4 +1,11 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/matchaty.apk",
+      "destination": "https://matchaty.pages.dev/matchaty.apk",
+      "statusCode": 302
+    }
+  ]
 }
